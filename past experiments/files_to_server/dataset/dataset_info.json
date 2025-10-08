@@ -1,0 +1,34 @@
+{
+    "cti-mcq_train":{
+        "file_name": "cti-mcq/train.jsonl",
+        "formatting": "alpaca"
+    },
+    "cti-mcq_val":{
+        "file_name": "cti-mcq/val.jsonl",
+        "formatting": "alpaca"
+    },
+    "cti-mcq_test":{
+        "file_name": "cti-mcq/test.jsonl",
+        "formatting": "alpaca"
+    },
+    "sentiment-reasoning_train":{
+        "file_name": "sentiment-reasoning/train.jsonl",
+        "formatting": "alpaca"
+    },
+    "sentiment-reasoning_val":{
+        "file_name": "sentiment-reasoning/val.jsonl",
+        "formatting": "alpaca"
+    },
+    "sentiment-reasoning_test":{
+        "file_name": "sentiment-reasoning/test.jsonl",
+        "formatting": "alpaca"
+    },
+    "cti-mcq1percentsentiment-reasoning_train":{
+        "file_name": "cti-mcq1percentsentiment-reasoning/train.jsonl",
+        "formatting": "alpaca"
+    },
+    "sentiment-reasoning1percentcti-mcq_train":{
+        "file_name": "sentiment-reasoning1percentcti-mcq/train.jsonl",
+        "formatting": "alpaca"
+    }
+}

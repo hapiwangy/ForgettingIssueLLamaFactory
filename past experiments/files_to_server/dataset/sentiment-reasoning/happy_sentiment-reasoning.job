@@ -1,0 +1,26 @@
+#!/bin/bash
+
+#SBATCH --account=ruishanl_1185        # 專案帳號
+#SBATCH --partition=gpu                # 使用 GPU 分區
+#SBATCH --gres=gpu:1                  # 要求 2 張 GPU
+#SBATCH --cpus-per-task=8              # 每個任務 8 顆 CPU
+#SBATCH --mem=32G                      # 記憶體 32GB
+#SBATCH --time=02:00:00                # 最長執行時間 2 小時
+ 
+
+# === 環境設定 ===
+module purge
+module load conda      # 載入 Anaconda (或你需要的環境)
+
+# === 啟動 Conda 環境 ===
+source activate forgetting                  # 改成你自己的環境名稱
+huggingface-cli login --token 
+
+# === 執行你的指令 ===
+lmf train dataset/sentiment-reasoning/sentiment-reasoning_config1.yaml
+lmf train dataset/sentiment-reasoning/sentiment-reasoning_config2.yaml
+lmf train dataset/sentiment-reasoning/sentiment-reasoning_config3.yaml
+lmf train dataset/sentiment-reasoning/sentiment-reasoning_inference1.yaml
+lmf train dataset/sentiment-reasoning/sentiment-reasoning_inference2.yaml
+lmf train dataset/sentiment-reasoning/sentiment-reasoning_inference3.yaml
+lmf train dataset/sentiment-reasoning/sentiment-reasoning_inference4.yaml

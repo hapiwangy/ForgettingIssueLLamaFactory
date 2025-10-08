@@ -1,0 +1,25 @@
+# ===== Model (載入你訓練輸出的權重) =====
+model_name_or_path: output/llama3_finetune_sentiment-reasoning_cti-mcq1percentsentiment-reasoning  # ←改成你的輸出資料夾
+template: llama3
+finetuning_type: full
+
+# ===== 任務：僅做推論 =====
+do_train: false
+do_eval: false
+do_predict: true
+predict_with_generate: true   # 生成文字而不是只算logits
+
+# ===== 資料集 =====
+dataset_dir: dataset
+eval_dataset: sentiment-reasoning_test  # ←對應 dataset_info.json 裡的名稱（test split）
+
+do_sample: false
+max_new_tokens: 512
+repetition_penalty: 1.0
+
+# ===== 執行與輸出 =====
+bf16: true                 # A100 可用；若不支援改 fp16: true
+per_device_eval_batch_size: 8
+output_dir: infer_outputs/llama3_finetune_sentiment-reasoning_cti-mcq1percentsentiment-reasoning
+overwrite_output_dir: true
+report_to: none

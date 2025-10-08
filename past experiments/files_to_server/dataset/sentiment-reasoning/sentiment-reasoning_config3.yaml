@@ -1,0 +1,34 @@
+model_name_or_path: output/llama3_finetune_sentiment-reasoning
+stage: sft
+do_train: true
+do_eval: true
+
+finetuning_type: full          
+template: llama3               # can change to alpaca
+
+dataset_dir: dataset
+
+dataset: cti-mcq1percentsentiment-reasoning_train
+
+eval_dataset: cti-mcq_val
+
+
+cutoff_len: 2048
+packing: false
+
+output_dir: output/llama3_finetune_sentiment-reasoning_cti-mcq1percentsentiment-reasoning
+num_train_epochs: 3
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 2e-5
+
+bf16: true
+logging_steps: 20
+eval_strategy: epoch
+save_strategy: epoch
+save_total_limit: 2
+
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+
+report_to: none
