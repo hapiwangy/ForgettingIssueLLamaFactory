@@ -1,0 +1,10 @@
+{
+    "predict_bleu-4": 61.78788363886342,
+    "predict_model_preparation_time": 0.0015,
+    "predict_rouge-1": 56.37030247479377,
+    "predict_rouge-2": 0.0,
+    "predict_rouge-l": 56.37030247479377,
+    "predict_runtime": 17.2731,
+    "predict_samples_per_second": 126.323,
+    "predict_steps_per_second": 15.805
+}

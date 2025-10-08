@@ -1,0 +1,8 @@
+You are given a classification task from a Sentiment-Reasoning benchmark dataset. 
+Your task is to choose the best option among the three categories provided. 
+Return your answer as a single uppercase letter: E, F or G.
+
+**Question:** {Question} 
+**Options:** E) negative F) neutral G) positive 
+
+**Important:** The last line of your answer should contain only one letter from the Options, with no additional text.

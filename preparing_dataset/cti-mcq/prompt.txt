@@ -1,0 +1,6 @@
+You are given a multiple-choice question (MCQ) from a Cyber Threat Intelligence (CTI) knowledge benchmark dataset. Your task is to choose the best option among the four provided. Return your answer as a single uppercase letter: A, B, C, or D. 
+**Question:** {Which process creation is an indicator of potential SYSTEM privilege escalation according to the detection section?} 
+**Options:** {A) C:\Windows\System32\services.exe B) C:\Windows\System32\cmd.exe C) C:\Windows\System32\rundll32.exe D) C:\Windows\System32\notepad.exe} 
+**Important:** The last line of your answer should contain only the single letter corresponding to the best option, with no additional text.
+
+// Question and answer can be found at the original dataset
