@@ -7,7 +7,7 @@ by running data_preprocessing.ipynb, preparing_dataset/datasetname should contai
 > adding prompt in the dataset with Column Prompt
 > transfer the True label as GT
 
-------checkpoint------
+------checkpoint------\n
 // dataset should contain the at least both columns of Prompt and GT 
 
 2. run the aplaca_formatter.py to produce the aplaca_formatter data for the llama-factory dataset requirements. (to files_ro_server/dataset)
